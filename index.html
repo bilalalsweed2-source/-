@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فريق الذكاء الاصطناعي</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#fff;font-family:Arial,sans-serif}
+header{padding:25px 7%;border-bottom:1px solid #26314b}
+h1{margin:0;color:#8ca9ff}
+header p{color:#aab5ca}
+main{max-width:1100px;margin:35px auto;padding:0 20px}
+.panel{background:#151e33;border:1px solid #293653;border-radius:16px;padding:22px;margin-bottom:22px}
+h2{margin-top:0}
+.agents{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.agent{background:#202c46;padding:17px;border-radius:12px}
+.agent h3{margin:0 0 10px;color:#9bb5ff}
+.status{color:#a8c7aa;font-size:13px}
+button{background:#5578ed;color:white;border:0;padding:13px 20px;border-radius:9px;cursor:pointer;font-size:15px}
+button:hover{background:#3e60d0}
+textarea{width:100%;min-height:100px;background:#0d1528;color:white;border:1px solid #354566;border-radius:10px;padding:14px;font-size:16px;margin:10px 0}
+#result{white-space:pre-wrap;line-height:1.8;color:#d4def5}
+</style>
+</head>
+<body>
+<header>
+<h1>فريق الذكاء الاصطناعي</h1>
+<p>منصة لإدارة فريق من الوكلاء الذكيين وتنفيذ المشاريع الرقمية</p>
+</header>
+<main>
+<section class="panel">
+<h2>لوحة القيادة</h2>
+<p>حالة المشروع: جاهز للبدء</p>
+<p>عدد أعضاء الفريق: 7</p>
+</section>
+
+<section class="panel">
+<h2>أعضاء الفريق</h2>
+<div class="agents">
+<div class="agent"><h3>المدير التنفيذي</h3><p>ينظم العمل ويوزع المهام.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>الباحث</h3><p>يبحث عن فرص تجارية.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>محلل السوق</h3><p>يدرس الطلب والمنافسة.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>المخطط</h3><p>يضع خطة التنفيذ.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>المنفذ</h3><p>ينشئ المنتجات والخدمات.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>المسوق</h3><p>يجهز العروض التسويقية.</p><span class="status">بانتظار المهام</span></div>
+<div class="agent"><h3>مراقب الجودة</h3><p>يراجع النتائج ويتحقق منها.</p><span class="status">بانتظار المهام</span></div>
+</div>
+</section>
+
+<section class="panel">
+<h2>إرسال مهمة جديدة</h2>
+<p>اكتب المهمة التي تريد من الفريق دراستها:</p>
+<textarea id="task" placeholder="مثال: ابحث عن فرصة لإنشاء منتج رقمي مطلوب في السوق..."></textarea>
+<button onclick="sendTask()">إرسال المهمة</button>
+<p id="result"></p>
+</section>
+</main>
+<script>
+function sendTask(){
+const task=document.getElementById("task").value.trim();
+const result=document.getElementById("result");
+if(!task){result.textContent="اكتب المهمة أولاً.";return;}
+result.textContent="تم تسجيل المهمة في واجهة المنصة. نحتاج إلى ربطها بخدمة ذكاء اصطناعي حتى يبدأ الوكلاء بتحليلها فعلياً.";
+}
+</script>
+</body>
+</html>
